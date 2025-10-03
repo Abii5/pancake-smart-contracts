@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Appisoul — AI Apps that Feel Human</title>
+    <meta name="description" content="Build delightful AI-native apps with Appisoul. Modern UX, fast, and privacy-first." />
+    <meta property="og:title" content="Appisoul — AI Apps that Feel Human" />
+    <meta property="og:description" content="Build delightful AI-native apps with Appisoul. Modern UX, fast, and privacy-first." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://appisoul.com" />
+    <meta property="og:image" content="/img/og.png" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0ea5e9" />
+
+    <!-- Tailwind CSS via CDN for quick iteration -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#effaff',
+                100: '#def4ff',
+                200: '#b6e8ff',
+                300: '#7bd7ff',
+                400: '#39c1ff',
+                500: '#0ea5e9',
+                600: '#0783c3',
+                700: '#08679b',
+                800: '#0b567f',
+                900: '#0d496a'
+              }
+            },
+            boxShadow: {
+              glow: '0 0 0 2px rgba(14,165,233,0.15), 0 10px 30px -10px rgba(14,165,233,0.4)'
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --ring: 0 0 0 3px rgba(14,165,233,0.35);
+      }
+      html { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; }
+      .container-bleed { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+      .gradient { background: radial-gradient(1200px 600px at 20% -10%, rgba(14,165,233,.20), transparent 50%), radial-gradient(1000px 500px at 80% -10%, rgba(56,189,248,.18), transparent 52%); }
+    </style>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-50">
+      <div class="container-bleed">
+        <nav class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 mt-4 flex items-center justify-between rounded-2xl px-4 py-3">
+          <a href="#" class="flex items-center gap-2">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand-500 text-white font-bold">A</span>
+            <span class="font-semibold tracking-tight">Appisoul</span>
+          </a>
+          <div class="hidden md:flex items-center gap-8 text-sm">
+            <a href="#features" class="hover:text-brand-500">Features</a>
+            <a href="#showcase" class="hover:text-brand-500">Showcase</a>
+            <a href="#pricing" class="hover:text-brand-500">Pricing</a>
+            <a href="#faq" class="hover:text-brand-500">FAQ</a>
+            <button id="modeToggle" aria-label="Toggle dark mode" class="rounded-lg px-3 py-2 ring-1 ring-zinc-200 dark:ring-white/10">Dark</button>
+          </div>
+          <div class="flex md:hidden">
+            <button id="menuButton" aria-label="Open menu" class="rounded-lg px-3 py-2 ring-1 ring-zinc-200 dark:ring-white/10">Menu</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="relative isolate pt-28 sm:pt-36 gradient overflow-hidden">
+        <div class="container-bleed">
+          <div class="grid lg:grid-cols-2 items-center gap-10 pb-16">
+            <div class="relative z-10">
+              <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+                Build AI apps that feel human
+              </h1>
+              <p class="mt-5 text-lg text-zinc-600 dark:text-zinc-300 max-w-xl">
+                Appisoul helps teams ship modern AI-native products with a premium UX, rapid iteration, and privacy-first architecture.
+              </p>
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <a href="#pricing" class="inline-flex items-center gap-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white px-5 py-3 shadow-glow transition">Get started</a>
+                <a href="#showcase" class="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 text-white px-5 py-3 ring-1 ring-white/15 transition">See examples</a>
+              </div>
+              <div class="mt-8 flex items-center gap-6 text-xs text-zinc-500 dark:text-zinc-400">
+                <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-400"></span> Production ready</div>
+                <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-sky-400"></span> Privacy-first</div>
+                <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-indigo-400"></span> Type-safe</div>
+              </div>
+            </div>
+            <div class="relative">
+              <div class="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-brand-500/20 blur-3xl"></div>
+              <div class="relative bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-3xl p-2 shadow-xl">
+                <div class="aspect-[16/10] w-full overflow-hidden rounded-2xl ring-1 ring-black/5 dark:ring-white/10">
+                  <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1600&auto=format&fit=crop" alt="App screenshot" class="h-full w-full object-cover" decoding="async" fetchpriority="high" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="py-20">
+        <div class="container-bleed">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Your unfair advantage</h2>
+            <p class="mt-3 text-zinc-600 dark:text-zinc-300">Ship faster with a cohesive toolkit designed for AI-native workflows.</p>
+          </div>
+          <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <!-- Card -->
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">⚡</div>
+              <h3 class="mt-4 font-semibold">Prebuilt AI Patterns</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Chat, agents, RAG, vector search, tools, and evals out of the box.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">🧠</div>
+              <h3 class="mt-4 font-semibold">Quality of Thought</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Type-safe flows, guardrails, and observability keep apps reliable.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">🔒</div>
+              <h3 class="mt-4 font-semibold">Privacy-first</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Keep sensitive data local or in your VPC with fine-grained control.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">🧩</div>
+              <h3 class="mt-4 font-semibold">Composable UI</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Modern components, keyboard-first UX, and beautiful motion.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">🚀</div>
+              <h3 class="mt-4 font-semibold">Blazing Fast</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Edge-cached assets, image optimization, and excellent Lighthouse score.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <div class="h-10 w-10 rounded-xl bg-brand-500/10 text-brand-600 flex items-center justify-center">🌗</div>
+              <h3 class="mt-4 font-semibold">Dark Mode</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Automatic theme with manual override for night owls.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Showcase -->
+      <section id="showcase" class="py-20">
+        <div class="container-bleed">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">See it in action</h2>
+            <p class="mt-3 text-zinc-600 dark:text-zinc-300">A curated gallery of polished AI experiences.</p>
+          </div>
+          <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="overflow-hidden rounded-2xl ring-1 ring-black/5 dark:ring-white/10">
+              <img src="https://images.unsplash.com/photo-1553484771-047a44eee27c?q=80&w=1600&auto=format&fit=crop" alt="Example 1" class="h-48 w-full object-cover" loading="lazy" decoding="async" />
+            </div>
+            <div class="overflow-hidden rounded-2xl ring-1 ring-black/5 dark:ring-white/10">
+              <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=1600&auto=format&fit=crop" alt="Example 2" class="h-48 w-full object-cover" loading="lazy" decoding="async" />
+            </div>
+            <div class="overflow-hidden rounded-2xl ring-1 ring-black/5 dark:ring-white/10">
+              <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=1600&auto=format&fit=crop" alt="Example 3" class="h-48 w-full object-cover" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing" class="py-20">
+        <div class="container-bleed">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Simple, transparent pricing</h2>
+            <p class="mt-3 text-zinc-600 dark:text-zinc-300">Start free. Scale as you grow.</p>
+          </div>
+          <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Starter</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">For prototypes and hobby projects</p>
+              <div class="mt-6 text-3xl font-extrabold tracking-tight">$0</div>
+              <ul class="mt-6 space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
+                <li>Up to 1,000 requests/mo</li>
+                <li>Community support</li>
+                <li>Basic components</li>
+              </ul>
+              <a href="#" class="mt-6 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600">Get started</a>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1 ring-2 ring-brand-500">
+              <h3 class="font-semibold">Pro</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">For growing products and teams</p>
+              <div class="mt-6 text-3xl font-extrabold tracking-tight">$49</div>
+              <ul class="mt-6 space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
+                <li>100,000 requests/mo</li>
+                <li>Email support</li>
+                <li>All components</li>
+              </ul>
+              <a href="#" class="mt-6 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600">Buy Pro</a>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Enterprise</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">For security & scale</p>
+              <div class="mt-6 text-3xl font-extrabold tracking-tight">Custom</div>
+              <ul class="mt-6 space-y-2 text-sm text-zinc-600 dark:text-zinc-300">
+                <li>SLA & dedicated support</li>
+                <li>On-prem or VPC</li>
+                <li>Custom integrations</li>
+              </ul>
+              <a href="#" class="mt-6 inline-flex rounded-lg bg-brand-500 px-4 py-2 text-white hover:bg-brand-600">Contact sales</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="py-20">
+        <div class="container-bleed">
+          <div class="mx-auto max-w-2xl text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Frequently asked questions</h2>
+            <p class="mt-3 text-zinc-600 dark:text-zinc-300">Quick answers to common questions.</p>
+          </div>
+          <div class="mt-10 grid gap-6 sm:grid-cols-2">
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Can I self-host?</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Yes. Deploy in your own infrastructure with optional managed add-ons.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Which models are supported?</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Use any OpenAI-compatible API. Bring your own keys.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Do you store my data?</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">No. You control data retention and redaction policies per app.</p>
+            </div>
+            <div class="bg-white/70 dark:bg-white/5 backdrop-blur-xl ring-1 ring-black/5 dark:ring-white/10 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-1">
+              <h3 class="font-semibold">Is there a free plan?</h3>
+              <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-300">Yes, the Starter plan is free for personal use.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-200/60 dark:border-white/10 py-10">
+      <div class="container-bleed">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div class="text-sm text-zinc-500 dark:text-zinc-400">© <span id="year"></span> Appisoul. All rights reserved.</div>
+          <div class="flex items-center gap-4 text-sm">
+            <a href="#" class="hover:text-brand-500">Privacy</a>
+            <a href="#" class="hover:text-brand-500">Terms</a>
+            <a href="mailto:hello@appisoul.com" class="hover:text-brand-500">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const yearEl = document.getElementById('year');
+      yearEl.textContent = new Date().getFullYear();
+      const modeToggle = document.getElementById('modeToggle');
+      const menuButton = document.getElementById('menuButton');
+
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const saved = localStorage.getItem('theme');
+      if ((saved === 'dark') || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+
+      modeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      });
+
+      menuButton?.addEventListener('click', () => {
+        alert('Navigation drawer would open here on mobile');
+      });
+    </script>
+  </body>
+</html>
